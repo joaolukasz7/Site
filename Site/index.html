@@ -1,0 +1,275 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>HondamShop</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light">
+
+    <!-- LOGO -->
+    <a class="navbar-brand" href="#">
+        HondaShop
+    </a>
+
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+
+        <!-- MENU -->
+        <ul class="navbar-nav">
+
+            <li class="nav-item">
+                <a class="nav-link" href="#">
+                    Categorias
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" href="#">
+                    Ofertas
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" href="#">
+                    Novidades
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" href="#">
+                    Contato
+                </a>
+            </li>
+
+        </ul>
+
+        <!-- PESQUISA CENTRAL -->
+        <div class="search-box mx-auto">
+            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+            <input type="text" placeholder="Pesquisar produtos...">
+        </div>
+
+        <!-- LOGIN + CARRINHO -->
+        <div class="d-flex align-items-center ml-auto">
+
+            <a href="Login.html" class="nav-link mr-3">
+                <i class="fa-regular fa-user"></i>
+                Entre ou 
+                Cadastre-se
+            </a>
+
+            <a href="#" class="nav-link">
+                <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+    <!-- BANNER -->
+    <section class="banner-section">
+
+        <div class="container">
+
+            <div class="banner-container">
+
+                <div id="carouselExampleControls" class="carousel slide" data-ride="carousel">
+
+                    <div class="carousel-inner">
+
+                        <div class="carousel-item active">
+                            <img src="Imagens/Slide3.png" class="d-block w-100">
+                        </div>
+
+                        <div class="carousel-item">
+                            <img src="Imagens/Slide2.png" class="d-block w-100">
+                        </div>
+
+                    </div>
+
+                    <button class="carousel-control-prev" type="button" data-target="#carouselExampleControls" data-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+
+                    <button class="carousel-control-next" type="button" data-target="#carouselExampleControls" data-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CATEGORIAS POPULARES -->
+    <section class="categorias-populares">
+
+        <div class="container">
+
+            <h2 class="titulo-categorias">
+                Categorias Populares
+            </h2>
+
+            <div class="row">
+
+                <div class="col-md-3">
+                    <div class="categoria-card">
+                        <img src="Imagens/doces.png">
+                        <p>Doces</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="categoria-card">
+                        <img src="Imagens/lamen.png">
+                        <p>Lamen</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="categoria-card">
+                        <img src="Imagens/bebidas.png">
+                        <p>Bebidas</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="categoria-card">
+                        <img src="Imagens/Bonecos.png">
+                        <p>Figuras & Brindes</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+<!-- Mais vendidos -->
+<section class="categorias-populares">
+
+    <div class="container">
+
+        <h2 class="titulo-categorias">
+            Mais Vendidos
+        </h2>
+
+        <div id="carouselCards" class="carousel slide" data-ride="carousel">
+
+            <div class="carousel-inner">
+
+                <!-- SLIDE 1 -->
+                <div class="carousel-item active">
+                    <div class="row">
+
+                        <div class="col-md-3">
+                            <div class="categoria-card">
+                                <img src="Imagens/Produto 1.png">
+                                <p>Boneco Japones</p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-3">
+                            <div class="categoria-card">
+                                <img src="Imagens/Produto 2.png">
+                                <p>Boneco Pikachu</p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-3">
+                            <div class="categoria-card">
+                                <img src="Imagens/Produto 3.png">
+                                <p>Boneco Demon Slayer</p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-3">
+                            <div class="categoria-card">
+                                <img src="Imagens/Produto 4.png">
+                                <p>Bebida Japonesa </p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- SLIDE 2 -->
+                <div class="carousel-item">
+                    <div class="row">
+
+                        <div class="col-md-3">
+                            <div class="categoria-card">
+                                <img src="Imagens/Produto 5.png">
+                                <p>Bebida Japonesa</p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-3">
+                            <div class="categoria-card">
+                                <img src="Imagens/Produto 6.png">
+                                <p>Lamen</p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-3">
+                            <div class="categoria-card">
+                                <img src="Imagens/Produto 7.png">
+                                <p>Caixa de Doces</p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-3">
+                            <div class="categoria-card">
+                                <img src="Imagens/Produto 8.png">
+                                <p>Doces Japoneses</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <a class="carousel-control-prev" href="#carouselCards" role="button" data-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </a>
+
+            <a class="carousel-control-next" href="#carouselCards" role="button" data-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
+
